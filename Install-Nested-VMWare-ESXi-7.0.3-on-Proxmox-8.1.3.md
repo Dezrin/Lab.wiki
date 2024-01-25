@@ -1,11 +1,11 @@
-#Install Nested VMWare ESXi 7.0.3 on Proxmox 8.1.3
+# Install Nested VMWare ESXi 7.0.3 on Proxmox 8.1.3
 
 ## Prerequisites
 - VMWare ESXi 7.0.3 Download ISO
 - *VMWare ISO uploaded to the local ISO manager within Proxmox*
 - Proxmox VM with at least 4vCPU (host) and 6GB Memory
 
-##Proxmox VM Creation
+## Proxmox VM Creation
 General: 
 - Name your VM appropriately
 
@@ -37,7 +37,7 @@ Network:
 
 ![image.png](https://fb.dezr.in/api/public/dl/SK8oY07r/share/wiki/nested-esxi/pxmx-config.png)
 
-##Complete the VMWare setup from within the Proxmox VM's console
+## Complete the VMWare setup from within the Proxmox VM's console
 
 ![image.png](https://fb.dezr.in/api/public/dl/AHYTHfaZ/share/wiki/nested-esxi/esx-install1.png)
 
