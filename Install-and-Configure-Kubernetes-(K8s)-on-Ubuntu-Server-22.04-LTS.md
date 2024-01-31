@@ -1,4 +1,4 @@
-#Install Kubernetes (K8s) on Ubuntu 22.04
+# Install Kubernetes (K8s) on Ubuntu 22.04
 
 ##Step 1 - Disable Swap
 ```sh
