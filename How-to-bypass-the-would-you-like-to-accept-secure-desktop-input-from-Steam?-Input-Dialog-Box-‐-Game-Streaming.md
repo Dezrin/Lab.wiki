@@ -1,5 +1,6 @@
 ## Workaround for the ``would you like to accept secure desktop input from Steam?`` error when attempting to Game Stream
 ![image](https://github.com/Dezrin/Lab/assets/8107171/c3228657-d291-4fb0-b6f9-1b2eb1f3b4ee)
+
 Suppose you have 2 PC's, PC A from where you're attempting to stream the game from, and PC B where the game is not installed. 
 ### 1) On B, RDP into A.
 
